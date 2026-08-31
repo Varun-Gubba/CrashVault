@@ -1,0 +1,6 @@
+[project]
+name = "crashvault"
+version = "0.1.0"
+description = "A zero-dependency embedded key-value store"
+readme = "README.md"
+requires-python = ">=3.10"
